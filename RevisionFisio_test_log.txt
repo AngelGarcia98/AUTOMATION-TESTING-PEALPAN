@@ -1,0 +1,378 @@
+
+[2025-08-06T13:23:10.544643300] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-06T13:23:10.544643300] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-06T13:23:17.679896200] Inicio de sesión exitoso
+[2025-08-06T13:23:33.603570600] ✔️ Se puede cambiar el Estado de las 36 características correctamente 
+[2025-08-06T13:23:36.457714100] ❌ Test Nueva Revisión FALLO: element click intercepted: Element <button _ngcontent-ng-c1043003786="" class="btn-primary w-full md:w-auto">...</button> is not clickable at point (1429, 151). Other element would receive the click: <div _ngcontent-ng-c1144598097="" aria-hidden="true" class="fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity"></div>
+  (Session info: chrome=138.0.7204.158)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a0a82ee8cdbbfb17c70aaf1ac0ea03c0, clickElement {id=f.85D30EF4C5FD4F1642A2253C597E3F34.d.EF0D573C585AE8E0F070D3423791DEB6.e.61}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54498}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54498/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (a0a82ee8cdbbfb17c70aaf1ac0ea03c0)] -> xpath: /html/body/app-root/app-layout-mantenimiento/div/div/app-fisiomecanica-page/main/div/div[2]/button]
+Session ID: a0a82ee8cdbbfb17c70aaf1ac0ea03c0
+[2025-08-06T13:26:15.789803] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-06T13:26:15.789803] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-06T13:26:22.309158500] Inicio de sesión exitoso
+[2025-08-06T13:26:37.365458400] ✔️ Se puede cambiar el Estado de las 36 características correctamente 
+[2025-08-06T13:26:40.728560] ❌ Test Nueva Revisión FALLO: element click intercepted: Element <button _ngcontent-ng-c1043003786="" class="btn-primary w-full md:w-auto">...</button> is not clickable at point (1941, 151). Other element would receive the click: <div _ngcontent-ng-c1144598097="" aria-hidden="true" class="fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity"></div>
+  (Session info: chrome=138.0.7204.158)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [38ce0fb00cce5cedc3f002391a6a1e3b, clickElement {id=f.71E5F55256BFAD030802BBE3002B2828.d.C91E1AE7821069D35F0CE2D54D500791.e.60}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54601}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54601/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (38ce0fb00cce5cedc3f002391a6a1e3b)] -> xpath: /html/body/app-root/app-layout-mantenimiento/div/div/app-fisiomecanica-page/main/div/div[2]/button]
+Session ID: 38ce0fb00cce5cedc3f002391a6a1e3b
+[2025-08-06T13:27:50.616861100] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-06T13:27:50.617917700] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-06T13:27:56.239430900] Inicio de sesión exitoso
+[2025-08-06T13:28:11.228053800] ✔️ Se puede cambiar el Estado de las 36 características correctamente 
+[2025-08-06T13:28:16.330374900] ❌ Test Nueva Revisión FALLO: element click intercepted: Element <button _ngcontent-ng-c1043003786="" class="btn-primary w-full md:w-auto">...</button> is not clickable at point (1429, 151). Other element would receive the click: <div _ngcontent-ng-c1144598097="" aria-hidden="true" class="fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity"></div>
+  (Session info: chrome=138.0.7204.158)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2b354f6007a374e4eff34b34177c6127, clickElement {id=f.48DE6AEB0BD671C09A1F1722B7BD58DA.d.4A015F8ABAA12AF4EA5F8A510B9C28D8.e.57}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54747}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54747/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (2b354f6007a374e4eff34b34177c6127)] -> xpath: /html/body/app-root/app-layout-mantenimiento/div/div/app-fisiomecanica-page/main/div/div[2]/button]
+Session ID: 2b354f6007a374e4eff34b34177c6127
+[2025-08-06T13:29:53.958165] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-06T13:29:53.959164500] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-06T13:29:59.585784700] Inicio de sesión exitoso
+[2025-08-06T13:30:14.989088600] ✔️ Se puede cambiar el Estado de las 36 características correctamente 
+[2025-08-06T13:30:22.698457] ❌ Test Nueva Revisión FALLO: element click intercepted: Element <button _ngcontent-ng-c1043003786="" class="btn-primary w-full md:w-auto">...</button> is not clickable at point (1429, 151). Other element would receive the click: <div _ngcontent-ng-c1144598097="" aria-hidden="true" class="fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity"></div>
+  (Session info: chrome=138.0.7204.158)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7cf4428eafd6fb70dfbe3e28944dec12, clickElement {id=f.6EF65A6109C69187E76B56BA6B88E6CC.d.5E3A1804970A59D0D2BB41F55EFA06E8.e.61}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54872}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54872/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (7cf4428eafd6fb70dfbe3e28944dec12)] -> xpath: /html/body/app-root/app-layout-mantenimiento/div/div/app-fisiomecanica-page/main/div/div[2]/button]
+Session ID: 7cf4428eafd6fb70dfbe3e28944dec12
+[2025-08-06T13:43:14.303336400] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-06T13:43:14.303336400] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-06T13:43:20.469292800] Inicio de sesión exitoso
+[2025-08-06T13:43:35.489468200] ✔️ Se puede cambiar el Estado de las 36 características correctamente 
+[2025-08-06T13:43:43.153644200] ❌ Test Nueva Revisión FALLO: element click intercepted: Element <button _ngcontent-ng-c1043003786="" class="btn-primary w-full md:w-auto">...</button> is not clickable at point (1429, 151). Other element would receive the click: <div _ngcontent-ng-c1144598097="" aria-hidden="true" class="fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity"></div>
+  (Session info: chrome=138.0.7204.158)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7007ff8014ed8cd35b8a1288473868d9, clickElement {id=f.5CFB159AC4C957341CDAB55A8F8B107D.d.2B754C033FEAA98983B7E14F2229773A.e.60}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55247}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55247/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (7007ff8014ed8cd35b8a1288473868d9)] -> xpath: /html/body/app-root/app-layout-mantenimiento/div/div/app-fisiomecanica-page/main/div/div[2]/button]
+Session ID: 7007ff8014ed8cd35b8a1288473868d9
+[2025-08-06T13:45:22.907396500] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-06T13:45:22.908486800] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-06T13:45:29.276700100] Inicio de sesión exitoso
+[2025-08-06T13:45:50.595655200] ✔️ Se puede cambiar el Estado de las 36 características correctamente 
+[2025-08-06T13:45:58.222622600] ❌ Test Nueva Revisión FALLO: element click intercepted: Element <button _ngcontent-ng-c1043003786="" class="btn-primary w-full md:w-auto">...</button> is not clickable at point (1429, 151). Other element would receive the click: <div _ngcontent-ng-c1144598097="" aria-hidden="true" class="fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity"></div>
+  (Session info: chrome=138.0.7204.158)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f120cd83659319b626af5b3f8ce4210f, clickElement {id=f.6168E766140E6CEFF60021AB968D9BC3.d.0D12928C6C149AC821EB2EEA0CAA4990.e.60}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55297}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55297/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f120cd83659319b626af5b3f8ce4210f)] -> xpath: /html/body/app-root/app-layout-mantenimiento/div/div/app-fisiomecanica-page/main/div/div[2]/button]
+Session ID: f120cd83659319b626af5b3f8ce4210f
+[2025-08-06T14:00:06.235620600] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-06T14:00:06.235620600] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-06T14:00:12.457051300] Inicio de sesión exitoso
+[2025-08-06T14:00:34.073400300] ✔️ Se puede cambiar el Estado de las 36 características correctamente 
+[2025-08-06T14:00:41.690723900] ❌ Test Nueva Revisión FALLO: element click intercepted: Element <button _ngcontent-ng-c1043003786="" class="btn-primary w-full md:w-auto">...</button> is not clickable at point (1429, 151). Other element would receive the click: <div _ngcontent-ng-c1144598097="" aria-hidden="true" class="fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity"></div>
+  (Session info: chrome=138.0.7204.158)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [834f8029c1bc8f6618d8f2a7883b7db2, clickElement {id=f.D0BDA988CDE32BE17632067100B1845C.d.83371A2871C83145C1CCDBBA35B7CAFB.e.47}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55732}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55732/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (834f8029c1bc8f6618d8f2a7883b7db2)] -> xpath: /html/body/app-root/app-layout-mantenimiento/div/div/app-fisiomecanica-page/main/div/div[2]/button]
+Session ID: 834f8029c1bc8f6618d8f2a7883b7db2
+[2025-08-11T12:43:21.346502700] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-11T12:43:21.347502100] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-11T12:43:30.691692200] Error durante el login: Expected condition failed: waiting for url to contain "configuraciones/users". Current url: "https://test-logistica.herramientaspealpan.com/auth/login" (tried for 3 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55664}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55664/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cfe6c279658588dd7296701941680060
+[2025-08-11T13:23:48.189874] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-11T13:23:48.190889200] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-11T13:23:57.166359300] Error durante el login: Expected condition failed: waiting for url to contain "configuraciones/users". Current url: "https://test-logistica.herramientaspealpan.com/auth/login" (tried for 3 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57337}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57337/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 725130a25fc5688d1a7b9d2dba7c90bc
+[2025-08-11T13:25:01.328624200] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-11T13:25:01.329565100] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-11T13:25:07.537486400] Inicio de sesión exitoso
+[2025-08-11T13:30:14.155677800] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-11T13:30:14.156675600] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-11T13:30:21.466526300] Inicio de sesión exitoso
+[2025-08-11T13:30:25.683612700] Columna encontrada: Id Articulo
+[2025-08-11T13:30:25.685951300] Columna encontrada: Descripción
+[2025-08-11T13:30:25.686513700] Falta la columna esperada: Almacen
+[2025-08-11T13:33:08.816388500] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-11T13:33:08.816388500] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-11T13:33:14.456583] Inicio de sesión exitoso
+[2025-08-11T13:33:18.211489200] Columna encontrada: Id Articulo
+[2025-08-11T13:33:18.211489200] Columna encontrada: Descripción
+[2025-08-11T13:33:18.211489200] Columna encontrada: Almacén
+[2025-08-11T13:33:18.211489200] Columna encontrada: Cantidad por caducar
+[2025-08-11T13:33:18.211489200] Columna encontrada: UM Conteo
+[2025-08-11T13:33:18.211489200] Columna encontrada: Fecha de conteo
+[2025-08-11T13:33:18.211489200] Columna encontrada: Fecha de caducidad
+[2025-08-11T13:48:28.433677400] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-11T13:48:28.434718400] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-11T13:48:35.383941900] Inicio de sesión exitoso
+[2025-08-11T13:48:38.953673100] Columna encontrada: Id Articulo
+[2025-08-11T13:48:38.953673100] Columna encontrada: Descripción
+[2025-08-11T13:48:38.953673100] Columna encontrada: Almacén
+[2025-08-11T13:48:38.953673100] Columna encontrada: Cantidad por caducar
+[2025-08-11T13:48:38.953673100] Columna encontrada: UM Conteo
+[2025-08-11T13:48:38.956736500] Columna encontrada: Fecha de conteo
+[2025-08-11T13:48:38.956736500] Columna encontrada: Fecha de caducidad
+[2025-08-11T13:48:42.142962700] No se encontró el botón 'Exportar'.
+[2025-08-11T13:57:39.787091900] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-11T13:57:39.787091900] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-11T13:57:45.612060300] Inicio de sesión exitoso
+[2025-08-11T13:57:52.265405300] No se encontró el botón 'Exportar'.
+[2025-08-11T13:58:51.726628800] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-08-11T13:58:51.726628800] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-08-11T13:58:57.521472700] Inicio de sesión exitoso
+[2025-08-11T13:59:04.233331200] ❌No se encontró el botón 'Exportar'.
+[2025-08-14T16:16:04.345570700] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:16:04.346577500] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:16:12.580363100] Error durante el login: Expected condition failed: waiting for url to contain "configuraciones/users". Current url: "https://test-logistica.herramientaspealpan.com/auth/login" (tried for 3 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51559}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51559/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a5bf24716073d2cfc81cb1bd6fc13152
+[2025-08-14T16:17:34.386956800] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:17:34.386956800] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:17:40.793573200] Inicio de sesión exitoso
+[2025-08-14T16:24:38.559863400] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:24:38.560892800] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:24:45.001605500] Inicio de sesión exitoso
+[2025-08-14T16:27:49.080955400] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:27:49.080955400] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:27:55.768955400] Inicio de sesión exitoso
+[2025-08-14T16:28:13.343655400] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:28:13.343655400] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:28:19.782451800] Inicio de sesión exitoso
+[2025-08-14T16:29:07.607428800] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:29:07.608431700] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:29:13.294646800] Inicio de sesión exitoso
+[2025-08-14T16:30:54.997936900] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:30:54.997936900] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:31:01.376039400] Inicio de sesión exitoso
+[2025-08-14T16:31:59.875280200] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:31:59.876278] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:32:06.327650800] Inicio de sesión exitoso
+[2025-08-14T16:32:49.694412600] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:32:49.695410700] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:32:56.044526] Inicio de sesión exitoso
+[2025-08-14T16:34:10.202378400] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:34:10.202378400] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:34:16.518543] Inicio de sesión exitoso
+[2025-08-14T16:34:39.257800700] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:34:39.258800100] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:34:45.750921400] Inicio de sesión exitoso
+[2025-08-14T16:37:16.819095200] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:37:16.819095200] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:37:23.749577700] Inicio de sesión exitoso
+[2025-08-14T16:38:01.588586500] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:38:01.589648800] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:38:08.344946800] Inicio de sesión exitoso
+[2025-08-14T16:39:02.166632200] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:39:02.167716800] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:39:09.040637] Inicio de sesión exitoso
+[2025-08-14T16:45:20.925281300] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:45:20.926279800] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:45:27.746612300] Inicio de sesión exitoso
+[2025-08-14T16:52:15.689491500] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:52:15.689491500] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:52:22.618474] Inicio de sesión exitoso
+[2025-08-14T16:58:03.816300700] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:58:03.817622700] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T16:58:10.809731800] Inicio de sesión exitoso
+[2025-08-14T16:59:55.650619] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T16:59:55.651619300] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T17:00:02.565158900] Inicio de sesión exitoso
+[2025-08-14T17:05:59.171315500] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T17:05:59.171315500] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T17:06:09.166062500] Inicio de sesión exitoso
+[2025-08-14T17:10:25.105886100] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T17:10:25.106886100] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T17:10:32.636772900] Inicio de sesión exitoso
+[2025-08-14T17:11:46.188934200] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T17:11:46.188934200] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T17:11:53.662375100] Inicio de sesión exitoso
+[2025-08-14T17:12:45.337262800] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T17:12:45.338262] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T17:12:51.792288100] Inicio de sesión exitoso
+[2025-08-14T17:15:05.755214300] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T17:15:05.755214300] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T17:15:13.809576300] Inicio de sesión exitoso
+[2025-08-14T17:28:54.165927200] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T17:28:54.165927200] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T17:29:00.828552600] Inicio de sesión exitoso
+[2025-08-14T17:31:18.600725400] 
+================== NUEVA PRUEBA: Nuevo Reenvio ==================
+
+[2025-08-14T17:31:18.601682400] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-08-14T17:31:25.511377800] Inicio de sesión exitoso
+[2025-08-15T09:39:40.434296200] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-08-15T09:39:40.435304100] Test NuevaReenvio: Crea un nuevo reenvio con fecha nota posterior al reenvio
+[2025-08-15T09:39:46.873825200] Inicio de sesión exitoso
+[2025-08-15T09:40:13.000288400] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-08-15T09:40:13.000288400] Test NuevaReenvio: Crea un nuevo reenvio con fecha nota posterior al reenvio
+[2025-08-15T09:40:19.245167900] Inicio de sesión exitoso
+[2025-09-17T14:17:09.814318500] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-09-17T14:17:09.816318500] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-09-17T14:17:16.142846600] Inicio de sesión exitoso
+[2025-09-17T14:17:22.421128400] ❌ Test Nueva Revisión FALLO: Expected condition failed: waiting for element to be clickable: By.xpath: //*[@id="vehicle-id"]/option[27] (tried for 3 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55111}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55111/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b2c1cc46c230b455913e9160b4929ea1
+[2025-09-17T14:20:09.499893] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-09-17T14:20:09.499893] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-09-17T14:20:15.834921400] Inicio de sesión exitoso
+[2025-09-17T14:20:22.505713400] ❌ Test Nueva Revisión FALLO: Expected condition failed: waiting for element to be clickable: By.xpath: //*[@id="vehicle-id"]/option[27] (tried for 3 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52743}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52743/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a9044363c2d981afdd0770a0ab3c9b5f
+[2025-09-17T14:21:41.294281700] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-09-17T14:21:41.295277700] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-09-17T14:21:47.517146100] Inicio de sesión exitoso
+[2025-09-17T14:21:52.891945] ❌ Test Nueva Revisión FALLO: invalid element state: Element is not currently interactable and may not be manipulated
+  (Session info: chrome=140.0.7339.128)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e0e9c05a563628618bbb3dead55708ed, clearElement {id=f.B1FE87C709A1C5877C6430C6D6F65E83.d.EF8975BCF0C452DB935FE0DD07BFF3B1.e.48}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61057}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61057/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (e0e9c05a563628618bbb3dead55708ed)] -> xpath: //*[@id="last-inspection-date"]]
+Session ID: e0e9c05a563628618bbb3dead55708ed
+[2025-09-17T14:22:47.283340900] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-09-17T14:22:47.283340900] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-09-17T14:22:53.723525] Inicio de sesión exitoso
+[2025-09-17T14:23:13.481394600] ❌ Test Nueva Revisión FALLO: Expected condition failed: waiting for element to be clickable: By.xpath: /html/body/app-root/app-layout-mantenimiento/div/div/app-fisiomecanica-page/app-modal-new-vehicle-inspection/div/div/div[2]/div[2]/div[2]/form/app-expandable-table-vehicle-inspection/div/section[5]/div (tried for 3 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53827}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53827/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2130f8ae3e9869dedc27ac8b0f8916ed
+[2025-09-17T14:33:32.061533200] 
+================== NUEVA PRUEBA: Nueva Revisión ==================
+
+[2025-09-17T14:33:32.061533200] Test NuevaRevisión: Cambio de estado de las caracteristicas de Revisión y cambio de INCOMPLETO A COMPLETO
+[2025-09-17T14:33:38.441097] Inicio de sesión exitoso
+[2025-09-17T14:34:00.194394300] ✔️ Se puede cambiar el Estado de las 36 características correctamente 
+[2025-09-17T14:34:07.648472900] ❌ Test Nueva Revisión FALLO: element click intercepted: Element <button _ngcontent-ng-c2050229701="" class="btn-primary w-full md:w-auto">...</button> is not clickable at point (1813, 151). Other element would receive the click: <div _ngcontent-ng-c2789259631="" aria-hidden="true" class="fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity"></div>
+  (Session info: chrome=140.0.7339.128)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [373cfda60beb8bcf630ae8962abc8e7e, clickElement {id=f.52B803753908F7E7220D443E0AA10F74.d.41875C3D7D5C8D678155B47CB7E71194.e.44}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50865}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50865/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (373cfda60beb8bcf630ae8962abc8e7e)] -> xpath: /html/body/app-root/app-layout-mantenimiento/div/div/app-fisiomecanica-page/main/div/div[2]/button]
+Session ID: 373cfda60beb8bcf630ae8962abc8e7e

@@ -1,0 +1,87 @@
+[2025-09-17T13:19:29.561904600] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha posterior al reenvio ==================
+
+[2025-09-17T13:19:29.561904600] Al crear un nuevo reenvio con fecha nota posterior al reenvio, no debe poder guardarse
+[2025-09-17T13:19:35.942860700] Inicio de sesión exitoso
+[2025-09-17T13:20:17.167884400] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:20:17.168888400] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:20:23.353788600] Inicio de sesión exitoso
+[2025-09-17T13:20:43.139152800] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:20:43.139152800] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:20:49.983020900] Inicio de sesión exitoso
+[2025-09-17T13:28:48.038094100] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:28:48.039098500] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:28:51.139222300] Error durante el login: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=140.0.7339.128)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ef7f98559935caa3a71a3bc3433e30fe, findElement {using=xpath, value=/html/body/app-root/app-layout-auth/app-login-page/main/div/div/form/div[1]/input}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62901}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62901/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef7f98559935caa3a71a3bc3433e30fe
+[2025-09-17T13:28:58.170948200] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:28:58.171955200] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:29:05.490927] Inicio de sesión exitoso
+[2025-09-17T13:30:49.778080700] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:30:49.779082900] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:30:57.539415400] Inicio de sesión exitoso
+[2025-09-17T13:31:13.961521800] Factura: 1051197 
+[2025-09-17T13:33:57.039636300] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:33:57.039636300] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:34:03.202301400] Inicio de sesión exitoso
+[2025-09-17T13:34:19.270097900] Factura: 1051197 
+[2025-09-17T13:36:13.818005800] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:36:13.819004100] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:36:20.493753700] Inicio de sesión exitoso
+[2025-09-17T13:36:36.660182800] Factura: 1051197 
+[2025-09-17T13:38:39.464271100] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:38:39.465267700] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:38:45.911575400] Inicio de sesión exitoso
+[2025-09-17T13:39:02.160174200] Factura: 1051197 
+[2025-09-17T13:40:07.591631] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:40:07.591631] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:40:13.833613300] Inicio de sesión exitoso
+[2025-09-17T13:40:30.156103100] Factura: 1051197 
+[2025-09-17T13:42:57.931314700] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:42:57.932311] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:43:04.169813] Inicio de sesión exitoso
+[2025-09-17T13:43:20.478699200] Factura: 1051197 
+[2025-09-17T13:46:03.222042500] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:46:03.224043900] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:46:10.999075400] Inicio de sesión exitoso
+[2025-09-17T13:46:27.301322200] Factura: 1051197 
+[2025-09-17T13:48:41.975352700] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-09-17T13:48:41.976366200] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-09-17T13:48:48.345851200] Inicio de sesión exitoso
+[2025-09-17T13:49:04.578606800] Factura: 1051197 
+[2025-10-21T15:20:53.840002600] 
+================== NUEVA PRUEBA: Nuevo Reenvio con fecha  ==================
+
+[2025-10-21T15:20:53.841039700] Test NuevaReenvio: Crea un nuevo reenvio
+[2025-10-21T15:21:02.069465100] Inicio de sesión exitoso
+[2025-10-21T15:21:18.398766600] Factura: 1051197 

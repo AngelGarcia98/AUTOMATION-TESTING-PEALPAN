@@ -1,0 +1,148 @@
+
+================== NUEVA PRUEBA ==================
+
+[2025-08-04T09:50:47.340301700] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-08-04T09:50:53.180795500] Inicio de sesión exitoso
+[2025-08-04T09:50:54.228021] ✔Fecha: 01-08-2025
+[2025-08-04T09:50:59.526018100] ✔️Hora Inicio: 8:00am
+[2025-08-04T09:51:00.276188500] ✔️Hora Fin: 8:20am
+[2025-08-04T09:51:00.308039600] ✔️ Tiempo máximo correcto: 00:20
+[2025-08-04T09:51:01.551125900] ✔️Observaciones: Testing 1
+[2025-08-04T09:51:02.957194500] ✔️ Test editarBitacora PASÓ correctamente.
+[2025-09-17T13:22:48.139008300] 
+================== NUEVA PRUEBA ==================
+
+[2025-09-17T13:22:48.141007300] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-09-17T13:22:54.529150200] Inicio de sesión exitoso
+[2025-09-17T13:22:55.591541700] ✔️Fecha: 01-08-2025
+[2025-09-17T13:23:02.043729700] ❌ Test editarBitacora FALLO: Expected condition failed: waiting for element to be clickable: By.xpath: /html/body/app-root/app-layout-entrega-cliente/div/div/app-bitacora-seguimiento-page/main/app-expandable-table/div/table/tbody/tr[1]/td[1]/span (tried for 3 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64973}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64973/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7a3f2b83af06fe28d54e3a805008f3d
+[2025-09-17T13:50:18.720329300] 
+================== NUEVA PRUEBA ==================
+
+[2025-09-17T13:50:18.720329300] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-09-17T13:50:25.084544400] Inicio de sesión exitoso
+[2025-09-17T13:50:26.439818200] ✔️Fecha: 01-08-2025
+[2025-09-17T13:50:32.844756400] ❌ Test editarBitacora FALLO: Expected condition failed: waiting for element to be clickable: By.xpath: /html/body/app-root/app-layout-entrega-cliente/div/div/app-bitacora-seguimiento-page/main/app-expandable-table/div/table/tbody/tr[1]/td[1]/span (tried for 3 second(s) with 500 milliseconds interval)
+[2025-09-17T13:50:43.836622800] 
+================== NUEVA PRUEBA ==================
+
+[2025-09-17T13:50:43.836622800] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-09-17T13:50:50.058108400] Inicio de sesión exitoso
+[2025-09-17T13:50:50.929387700] ✔️Fecha: 01-08-2025
+[2025-09-17T13:50:57.379530700] ❌ Test editarBitacora FALLO: Expected condition failed: waiting for element to be clickable: By.xpath: /html/body/app-root/app-layout-entrega-cliente/div/div/app-bitacora-seguimiento-page/main/app-expandable-table/div/table/tbody/tr[1]/td[1]/span (tried for 3 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61227}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61227/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ff383f42ac47926b8a2e263e627fae17
+[2025-09-17T13:52:48.524252400] 
+================== NUEVA PRUEBA ==================
+
+[2025-09-17T13:52:48.524252400] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-09-17T13:52:54.950433400] Inicio de sesión exitoso
+[2025-09-17T13:52:55.974843900] ✔️Fecha: 01-09-2025
+[2025-09-17T13:53:02.388865] ❌ Test editarBitacora FALLO: Expected condition failed: waiting for element to be clickable: By.xpath: /html/body/app-root/app-layout-entrega-cliente/div/div/app-bitacora-seguimiento-page/main/app-expandable-table/div/table/tbody/tr[1]/td[1]/span (tried for 3 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62870}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62870/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d1d753acbf06612fa59ac0c9e1d3efd4
+[2025-09-17T13:53:38.270104700] 
+================== NUEVA PRUEBA ==================
+
+[2025-09-17T13:53:38.271034700] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-09-17T13:53:44.659204] Inicio de sesión exitoso
+[2025-09-17T13:53:45.591944800] ✔️Fecha: 01-09-2025
+[2025-09-17T13:53:51.814222400] ✔️Hora Inicio: 8:20am
+[2025-09-17T13:53:53.225349200] ✔️Hora Fin: 8:20am
+[2025-09-17T13:53:53.260228600] ✔️ Tiempo máximo correcto: 00:20
+[2025-09-17T13:53:56.549718900] ❌ Test editarBitacora FALLO: Expected condition failed: waiting for visibility of element located by By.xpath: /html/body/app-root/app-layout-entrega-cliente/div/div/app-bitacora-seguimiento-page/main/app-modal-add-item-log/div/form/div/div[2]/div[2]/div/form/div[5]/textarea (tried for 3 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50958}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50958/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 296a62d1a927100f0106c7ed243ba8c2
+[2025-09-17T13:55:49.615065400] 
+================== NUEVA PRUEBA ==================
+
+[2025-09-17T13:55:49.615065400] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-09-17T13:55:55.908137300] Inicio de sesión exitoso
+[2025-09-17T13:55:56.947543200] ✔️Fecha: 01-09-2025
+[2025-09-17T13:56:02.456858300] ✔️Hora Inicio: 8:20am
+[2025-09-17T13:56:10.632080] ❌ Test editarBitacora FALLO: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/app-root/app-layout-entrega-cliente/div/div/app-bitacora-seguimiento-page/main/app-modal-add-item-log/div/form/div/div[2]/div[2]/div/form/div[3]/div[2]/input"}
+  (Session info: chrome=140.0.7339.128)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1289c02873eda8b5d52b87bc17d1aa12, findElement {value=/html/body/app-root/app-layout-entrega-cliente/div/div/app-bitacora-seguimiento-page/main/app-modal-add-item-log/div/form/div/div[2]/div[2]/div/form/div[3]/div[2]/input, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58528}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58528/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1289c02873eda8b5d52b87bc17d1aa12
+[2025-09-17T14:01:57.118786500] 
+================== NUEVA PRUEBA ==================
+
+[2025-09-17T14:01:57.119684100] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-09-17T14:02:03.488178200] Inicio de sesión exitoso
+[2025-09-17T14:02:04.647280900] ✔️Fecha: 01-09-2025
+[2025-09-17T14:02:11.235341200] ✔️Hora Inicio: 8:20am
+[2025-09-17T14:02:20.066184500] ✔️Hora Fin: 8:20am
+[2025-09-17T14:02:20.109880300] ✔️ Tiempo máximo correcto: 00:20
+[2025-09-17T14:02:23.293316500] ❌ Test editarBitacora FALLO: Expected condition failed: waiting for visibility of element located by By.xpath: /html/body/app-root/app-layout-entrega-cliente/div/div/app-bitacora-seguimiento-page/main/app-modal-add-item-log/div/form/div/div[2]/div[2]/div/form/div[5]/textarea (tried for 3 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54785}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54785/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 71051becb81e4076e983943f3a271b4b
+[2025-09-17T14:03:29.836985900] 
+================== NUEVA PRUEBA ==================
+
+[2025-09-17T14:03:29.837987800] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-09-17T14:03:36.230454100] Inicio de sesión exitoso
+[2025-09-17T14:03:39.214195800] ✔️Fecha: 01-09-2025
+[2025-09-17T14:03:46.767284400] ✔️Hora Inicio: 8:20am
+[2025-09-17T14:03:55.633756200] ✔️Hora Fin: 8:20am
+[2025-09-17T14:03:55.673056600] ✔️ Tiempo máximo correcto: 00:20
+[2025-09-17T14:03:57.288826200] ✔️Observaciones: Tecnolika
+[2025-09-17T14:04:02.103808600] ✔️ Test editarBitacora PASÓ correctamente.
+[2025-09-17T14:24:08.077218] 
+================== NUEVA PRUEBA ==================
+
+[2025-09-17T14:24:08.078217300] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-09-17T14:24:14.467518700] Inicio de sesión exitoso
+[2025-09-17T14:24:15.381107100] ✔️Fecha: 01-09-2025
+[2025-09-17T14:24:19.848211100] ❌ Test editarBitacora FALLO: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=140.0.7339.128)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [584f3a9d6be71f63d5f483597a426d92, findElement {using=xpath, value=/html/body/app-root/app-layout-entrega-cliente/div/div/app-bitacora-seguimiento-page/main/app-expandable-table/div/table/tbody/tr[2]/td[14]/button}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49676}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49676/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 584f3a9d6be71f63d5f483597a426d92
+[2025-09-17T14:26:41.646392700] 
+================== NUEVA PRUEBA ==================
+
+[2025-09-17T14:26:41.646392700] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-09-17T14:26:48.175099900] Inicio de sesión exitoso
+[2025-09-17T14:26:49.318282900] ✔️Fecha: 01-09-2025
+[2025-09-17T14:26:55.746710300] ✔️Hora Inicio: 8:20am
+[2025-09-17T14:27:04.616983500] ✔️Hora Fin: 8:20am
+[2025-09-17T14:27:04.652570100] ✔️ Tiempo máximo correcto: 00:20
+[2025-09-17T14:27:06.161850900] ✔️Observaciones: Tecnolika
+[2025-09-17T14:27:09.484745500] ✔️ Test editarBitacora PASÓ correctamente.
+[2025-09-17T14:31:43.475098600] 
+================== NUEVA PRUEBA ==================
+
+[2025-09-17T14:31:43.476111300] Test editaeBitacora: valida que se pueda editar y guardar la bitacora correctamente
+[2025-09-17T14:31:50.826171900] Inicio de sesión exitoso
+[2025-09-17T14:31:51.944976400] ✔️Fecha: 01-09-2025
+[2025-09-17T14:31:58.709093200] ✔️Hora Inicio: 8:20am
+[2025-09-17T14:32:07.583513500] ✔️Hora Fin: 8:20am
+[2025-09-17T14:32:07.627165] ✔️ Tiempo máximo correcto: 00:20
+[2025-09-17T14:32:09.150805] ✔️Observaciones: Tecnolika
+[2025-09-17T14:32:12.924858400] ✔️ Test editarBitacora PASÓ correctamente.
